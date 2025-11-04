@@ -7,6 +7,7 @@ import GlobalTalentGateway from "@/components/Home/GlobalTalentGateway";
 import NovotionHero from "@/components/Home/Herosection";
 import OysterCta from "@/components/Home/HomeCtaSection";
 import CtaSection from "@/components/Home/HomeCtaSection";
+import NovotionServices from "@/components/Home/Homeservice";
 import IndustrySlider from "@/components/Home/IndustrySlider";
 import KeyStatistics from "@/components/Home/KeyStatistics";
 import NovotionAbout from "@/components/Home/NovotionAbout";
@@ -34,6 +35,8 @@ export default function Home() {
       <KeyStatistics/>
 
       <GlobalTalentGateway/>
+
+      <NovotionServices/>
 
       <TestimonialSlider/>
 
